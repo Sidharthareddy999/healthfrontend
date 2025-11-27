@@ -28,8 +28,8 @@ jobs:
 
       - name: Configure Git identity
         run: |
-          git config --global user.name "phani2498"
-          git config --global user.email "phaneendra2017@gmail.com"
+          git config --global user.name "Ashokchandra333"
+          git config --global user.email "gorlaashokchandra@gmail.com"
 
       - name: Authenticate and deploy to GitHub Pages
         env:
